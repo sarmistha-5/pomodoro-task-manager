@@ -1,16 +1,26 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Pomodoro Task Manager: 
 
-Currently, two official plugins are available:
+A productivity app built with React and Tailwind CSS that combines the Pomodoro technique with task management to help you stay focused and get things done.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 Live Demo: pomodoro-task-manager.vercel.app
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+ Features:
 
-## Expanding the ESLint configuration
+- Pomodoro Timer — 25-minute focus sessions with short and long break intervals
+- Task Management — Add, complete, and delete tasks linked to your Pomodoro sessions
+- SVG Ring Animation — Smooth circular progress ring that visualizes time remaining
+- Audio Alerts — Web Audio API-powered sound notifications when a session ends
+- Dark Mode — Toggle between light and dark themes
+- Persistent Storage — Tasks and timer state saved via localStorage — no data lost on    refresh
+- Responsive Design — Works seamlessly on desktop and mobile
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+Tech Stack :
+Frontend : React.js 
+Styling : Tailwind CSS
+Animation : SVG + CSS transitions
+Audio : Web Audio API 
+Storage : localStorage
+Deployment : Vercel
